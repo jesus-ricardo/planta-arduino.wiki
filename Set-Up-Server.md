@@ -20,9 +20,11 @@ execute:
 **Windows**
 
 `mkdir C:\mongodb;`
-`windows: mongod --dbpath C:\mongodb\data`
+
+`mongod --dbpath C:\mongodb\data`
 
 **Linux**
 
 `sudo mkdir /mongodb/data;`
+
 `sudo mongod --dbpath C:\mongodb\data`
