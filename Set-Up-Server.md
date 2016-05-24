@@ -1,5 +1,6 @@
 Run node Server
 go to server directory
+
 **Windows**
 
 `cd C:\planta-arduino;`
