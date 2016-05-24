@@ -5,6 +5,7 @@ In the project
 `bower install`
 
 `gulp`
+
 `ionic resources`
 
 **Android**
