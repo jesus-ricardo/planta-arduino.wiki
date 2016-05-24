@@ -22,9 +22,13 @@ execute:
 
 `mkdir C:\mongodb;`
 
+`mkdir C:\mongodb\data;`
+
 `mongod --dbpath C:\mongodb\data`
 
 **Linux**
+
+`mkdir /mongodb;`
 
 `sudo mkdir /mongodb/data;`
 
