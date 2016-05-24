@@ -1,5 +1,9 @@
 In the project
 
+`npm install`
+
+`bower install`
+
 `gulp`
 `ionic resources`
 
