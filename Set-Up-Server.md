@@ -28,8 +28,8 @@ execute:
 
 **Linux**
 
-`mkdir /mongodb;`
+`sudo mkdir /var/mongodb;`
 
-`sudo mkdir /mongodb/data;`
+`sudo mkdir /var/mongodb/data;`
 
-`sudo mongod --dbpath C:\mongodb\data`
+`sudo mongod --dbpath /var/mongodb/data`
