@@ -16,7 +16,9 @@ default port is **8888**.
 
 Run mongod database
 execute:
+
 **Windows**
+
 `mkdir C:\mongodb;`
 `windows: mongod --dbpath C:\mongodb\data`
 
