@@ -3,13 +3,15 @@ go to server directory
 
 **Windows**
 
-`cd C:\planta-arduino;`
+`cd C:\planta-arduino\server;`
 
 **Linux**
 
-`cd /planta-arduino;`
+`cd /planta-arduino/server;`
 
 and then execute
+
+`npm install`
 
 `node app`
 
