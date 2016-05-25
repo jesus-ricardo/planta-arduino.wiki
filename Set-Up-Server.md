@@ -18,7 +18,6 @@ and then execute
 default port is **8888**.
 
 # Run mongod database
-execute:
 
 **Windows**
 
