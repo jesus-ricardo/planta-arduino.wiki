@@ -1,4 +1,4 @@
-Run node Server
+# Run node Server
 go to server directory
 
 **Windows**
@@ -17,7 +17,7 @@ and then execute
 
 default port is **8888**.
 
-Run mongod database
+# Run mongod database
 execute:
 
 **Windows**
