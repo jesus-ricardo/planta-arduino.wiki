@@ -18,7 +18,7 @@ Run android in device or emulated
 
 `ionic run -cls`
 
--Just in mac devices.
+**Just in mac devices.**
 
 add ios to platform available
 
