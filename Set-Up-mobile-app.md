@@ -6,6 +6,8 @@ In the project
 
 `gulp`
 
+`ionic platform add android`
+
 `ionic resources`
 
 **Android**
